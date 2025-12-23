@@ -1,0 +1,1 @@
+# faru76.github.io
